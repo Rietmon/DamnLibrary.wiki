@@ -1,4 +1,3 @@
-# Damn Library  
 Welcome to the DamnLibrary wiki!  
 Here is Documentation for each part of library:  
 * 3RD  
