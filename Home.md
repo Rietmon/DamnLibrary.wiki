@@ -1,16 +1,16 @@
 Welcome to the DamnLibrary wiki!  
 Here is Documentation for each part of library:  
-* 3RD  
-* Animations (not working now)  
-* Attributes  
-* Behaviours  
-* Debugging  
-* Extensions  
-* Game  
-* IO  
-* Linkers  
-* Management  
-* Mathematics  
-* Networking  
-* Other  
-* Serialization
+* [3RD](https://github.com/Rietmon/DamnLibrary/wiki/3RD) 
+* [Animations](https://github.com/Rietmon/DamnLibrary/wiki/Animations) (not working now)  
+* [Attributes](https://github.com/Rietmon/DamnLibrary/wiki/Attributes)  
+* [Behaviours](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours)  
+* [Debugging](https://github.com/Rietmon/DamnLibrary/wiki/Debugging)  
+* [Extensions](https://github.com/Rietmon/DamnLibrary/wiki/Extensions)  
+* [Game](https://github.com/Rietmon/DamnLibrary/wiki/Game)  
+* [IO](https://github.com/Rietmon/DamnLibrary/wiki/IO)  
+* [Linkers](https://github.com/Rietmon/DamnLibrary/wiki/Linkers)  
+* [Management](https://github.com/Rietmon/DamnLibrary/wiki/Management)  
+* [Mathematics](https://github.com/Rietmon/DamnLibrary/wiki/Mathematics)  
+* [Networking](https://github.com/Rietmon/DamnLibrary/wiki/Networking)  
+* [Other](https://github.com/Rietmon/DamnLibrary/wiki/Other)  
+* [Serialization](https://github.com/Rietmon/DamnLibrary/wiki/Serialization)
