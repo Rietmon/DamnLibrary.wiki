@@ -1,8 +1,8 @@
 Here is Documentation for Behaviours:  
 
-* [UnityBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-UnityBehaviour)
-* [UIUnityBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-UIUnityBehaviour)
+* [DamnBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-DamnBehaviour)
+* [UIDamnBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-UIDamnBehaviour)
 * [SingletonBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-SingletonBehaviour)
-* [SerializableUnityBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-SerializableUnityBehaviour)
+* [SerializableDamnBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-SerializableDamnBehaviour)
 * [WindowBehaviour](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-WindowBehaviour)
 * [Singleton](https://github.com/Rietmon/DamnLibrary/wiki/Behaviours:-Singleton)
